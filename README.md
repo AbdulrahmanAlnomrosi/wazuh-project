@@ -1,5 +1,5 @@
 # wazuh-project
-this repo is made to showcase the active response in wazuh how to integrate virustotal(VT) to wazuh 
+this repo is made to showcase the active response in wazuh and how to integrate virustotal(VT) to wazuh 
 
 ## prerequisite:
 **wazuh server and an agent**
@@ -18,7 +18,7 @@ first in the _**agent Virtual machine(Vm)**_ create a folder that we will monito
 <img width="1918" height="878" alt="ubuntu agent 1-2026-11-23-22-54-26" src="https://github.com/user-attachments/assets/4f30315a-a240-4705-a5af-614bac83026c" />
 
 
-now in the _**server Vm**_ enter the wazuh dashboard locate the agents managment and enter groups section and press the enter the **edit group configuration**
+now in the _**server Vm**_ enter the wazuh dashboard, locate the agents managment and enter groups section and press the enter the **edit group configuration**
 
 
 <img width="1748" height="732" alt="image" src="https://github.com/user-attachments/assets/7a9b03d9-c907-4931-92a2-b680c2dbbe33" />
